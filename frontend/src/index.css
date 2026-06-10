@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Lightweight article preview styling (avoids the typography plugin dependency). */
+.prose { color: #334155; line-height: 1.7; }
+.prose h1 { font-size: 1.75rem; font-weight: 700; margin: 1.25rem 0 0.75rem; color: #0f172a; }
+.prose h2 { font-size: 1.35rem; font-weight: 700; margin: 1.5rem 0 0.5rem; color: #0f172a; }
+.prose h3 { font-size: 1.1rem; font-weight: 600; margin: 1rem 0 0.4rem; color: #1e293b; }
+.prose p { margin: 0.6rem 0; }
+.prose ul, .prose ol { margin: 0.6rem 0; padding-left: 1.4rem; }
+.prose li { margin: 0.25rem 0; }
+.prose a { color: #4f46e5; text-decoration: underline; }
+.prose strong { color: #0f172a; }
+.prose code { background: #eef2ff; padding: 0.1rem 0.3rem; border-radius: 0.25rem; font-size: 0.85em; }

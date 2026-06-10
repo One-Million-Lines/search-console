@@ -1,0 +1,14 @@
+services:
+  organicloop:
+    build: .
+    ports:
+      - "8091:8091"
+    volumes:
+      # Persist the local SQLite DB, exports and images on the host.
+      - ./backend/data:/app/backend/data
+    environment:
+      - APP_DB_URL=sqlite:///./data/organicloop.db
+      # Configure an LLM to leave heuristic mode (optional):
+      # - LLM_API_KEY=sk-...
+      # - LLM_MODEL=gpt-4o-mini
+    restart: unless-stopped

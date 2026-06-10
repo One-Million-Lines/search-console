@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local data (SQLite db, exports, images, logs)
+backend/data/
+!backend/data/.gitkeep
+
+# Secrets / config
+backend/.env
+backend/*.json
+data/gsc_token.json
+*credentials*.json
+!backend/.env.example
+
+
+# Node / frontend
+node_modules/
+frontend/dist/
+backend/static/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
