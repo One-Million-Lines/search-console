@@ -29,3 +29,5 @@ backend/static/
 .vscode/
 .idea/
 
+instructions.md
+prompt.txt
