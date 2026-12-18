@@ -29,7 +29,7 @@ class Settings(BaseSettings):
 
     # --- LLM (OpenAI-compatible, via litellm) ---
     LLM_PROVIDER: str = "openai"
-    LLM_MODEL: str = "gpt-4o-mini"
+    LLM_MODEL: str = "gpt-6-luna"
     LLM_API_KEY: str = ""
     LLM_BASE_URL: str = ""
     LLM_TEMPERATURE: float = 0.4
