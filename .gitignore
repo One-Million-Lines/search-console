@@ -39,3 +39,6 @@ backend/static/
 
 instructions.md
 prompt.txt
+
+# TypeScript build cache
+*.tsbuildinfo
